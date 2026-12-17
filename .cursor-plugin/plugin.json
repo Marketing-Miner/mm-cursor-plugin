@@ -1,0 +1,23 @@
+{
+  "name": "marketing-miner",
+  "description": "SEO data from Marketing Miner (search volumes, keyword research, rankings and traffic estimates for any domain, competitors included), your own Google Search Console, Analytics and Sheets data and your Marketing Miner SERP and AI tracking projects, plus an SEO consultant skill that grounds every recommendation in those numbers.",
+  "version": "2.0.0",
+  "author": {
+    "name": "Marketing Miner",
+    "email": "info@marketingminer.com"
+  },
+  "homepage": "https://www.marketingminer.com/en/features/mcp",
+  "repository": "https://github.com/Marketing-Miner/mm-cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "keywords",
+    "search-console",
+    "competitors",
+    "content",
+    "marketing",
+    "rank-tracking",
+    "ai-visibility"
+  ],
+  "logo": "assets/logo.png"
+}
